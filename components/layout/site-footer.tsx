@@ -49,7 +49,7 @@ export function SiteFooter() {
       </div>
 
       <div className="mx-auto mt-8 w-full max-w-7xl border-t border-white/20 pt-5 text-xs text-[var(--text-muted)] dark:border-white/10">
-        © {new Date().getFullYear()} Calculate Pro. Precision tools for practical electronics.
+        © {new Date().getFullYear()} Calculate Pro. Precision tools for practical electronics developed by <a href="https://antor.pro.bd" className="text-[var(--accent-soft)] hover:underline" target="_blank" rel="noopener noreferrer">Antor Ahmed</a>.
       </div>
     </footer>
   );

@@ -184,7 +184,7 @@ export function RequestCalculatorForm() {
           </label>
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center gap-3">
+        <div className="mt-5 flex flex-wrap items-center justify-end gap-3">
           <RippleButton
             type="submit"
             disabled={isSubmitting}
@@ -192,9 +192,6 @@ export function RequestCalculatorForm() {
           >
             {isSubmitting ? "Submitting..." : "Submit Request"}
           </RippleButton>
-          <p className="text-xs text-[var(--text-muted)]">
-            API endpoint is ready for email or database integrations.
-          </p>
         </div>
       </form>
 
